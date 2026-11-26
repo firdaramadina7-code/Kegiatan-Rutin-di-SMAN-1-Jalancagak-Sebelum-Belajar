@@ -1,0 +1,224 @@
+/* =====================================
+   EDITORIAL GOLD & FOREST GREEN
+   SMAN 1 JALANCAGAK
+===================================== */
+
+:root {
+  --forest: #193D32;
+  --forest-light: #294B3D;
+  --gold: #B69B61;
+  --ivory: #F3F0E7;
+  --olive: #64735C;
+  --charcoal: #343A34;
+  --white: #FFFFFF;
+}
+
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 45px 7%;
+  background-color: var(--ivory);
+  color: var(--charcoal);
+  font-family: Arial, sans-serif;
+  line-height: 1.8;
+}
+
+/* GAMBAR UTAMA */
+body > img:first-of-type {
+  width: 100%;
+  max-width: 1100px;
+  max-height: 440px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 35px;
+  border-radius: 3px;
+  border-bottom: 5px solid var(--gold);
+}
+
+/* GAMBAR KEDUA YANG MASIH KOSONG */
+body > img:nth-of-type(2) {
+  display: none;
+}
+
+/* JUDUL UTAMA */
+h1 {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 55px 35px;
+  background-color: var(--forest);
+  color: var(--ivory);
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 48px);
+  font-weight: normal;
+  line-height: 1.35;
+  letter-spacing: 2px;
+  text-align: left;
+  border-left: 7px solid var(--gold);
+}
+
+/* KALIMAT PEMBUKA */
+body > p:first-of-type {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+  padding: 20px 25px;
+  background: #E5E2D7;
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+  text-align: left;
+}
+
+/* LINK INSTAGRAM */
+a {
+  color: var(--forest);
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+body > a {
+  display: inline-block;
+  margin: 10px 0 25px;
+  padding: 10px 20px;
+  border: 1px solid var(--gold);
+  color: var(--forest);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+/* JUDUL BAGIAN */
+h2 {
+  margin-top: 55px;
+  margin-bottom: 20px;
+  padding-left: 18px;
+  border-left: 4px solid var(--gold);
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: clamp(22px, 3vw, 30px);
+  font-weight: normal;
+  line-height: 1.5;
+}
+
+/* SUBJUDUL */
+h3 {
+  margin-top: 40px;
+  color: var(--forest);
+  font-family: Georgia, serif;
+  font-size: 22px;
+}
+
+/* PARAGRAF */
+p {
+  max-width: 1000px;
+  margin: 18px 0;
+  color: var(--charcoal);
+  font-size: 15px;
+  line-height: 2;
+  text-align: justify;
+}
+
+/* AJAKAN KEGIATAN */
+h3:first-of-type {
+  padding-top: 25px;
+  border-top: 1px solid var(--gold);
+}
+
+/* DAFTAR KEGIATAN */
+ol {
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 25px 35px 25px 55px;
+  background-color: #E5E8DF;
+  border-top: 3px solid var(--gold);
+  border-radius: 3px;
+}
+
+li {
+  margin: 12px 0;
+  padding: 14px 18px;
+  background-color: var(--white);
+  border-left: 3px solid var(--gold);
+  transition: 0.3s;
+}
+
+li:hover {
+  background-color: #F0EBDD;
+  transform: translateX(5px);
+}
+
+/* LINK HARI */
+.teks-hari {
+  color: var(--forest);
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.teks-hari:hover {
+  color: var(--gold);
+}
+
+/* PENUTUP */
+body > h3:last-of-type {
+  margin: 55px auto 20px;
+  padding: 30px 20px;
+  background-color: var(--forest);
+  border-bottom: 5px solid var(--gold);
+  color: var(--ivory);
+  text-align: center;
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+/* TAMPILAN HP */
+@media (max-width: 600px) {
+  body {
+      padding: 20px 16px;
+  }
+
+  body > img:first-of-type {
+      max-height: 230px;
+  }
+
+  h1 {
+      padding: 35px 20px;
+      font-size: 26px;
+  }
+
+  h2 {
+      font-size: 23px;
+  }
+
+  h3 {
+      font-size: 19px;
+  }
+
+  p {
+      font-size: 14px;
+  }
+
+  ol {
+      padding: 20px 15px 20px 38px;
+  }
+
+  li {
+      padding: 12px;
+  }
+
+  .teks-hari {
+      font-size: 12px;
+  }
+}
